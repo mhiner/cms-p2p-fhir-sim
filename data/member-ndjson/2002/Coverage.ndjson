@@ -1,0 +1,1 @@
+{"resourceType":"Coverage","id":"cov-2002","meta":{"lastUpdated":"2024-08-01T09:30:00.000Z"},"status":"active","beneficiary":{"reference":"Patient/2002"},"subscriberId":"45567","payor":[{"display":"Example Prior Payer"}]}

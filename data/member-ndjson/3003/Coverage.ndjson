@@ -1,0 +1,1 @@
+{"resourceType":"Coverage","id":"cov-3003","meta":{"lastUpdated":"2025-02-01T15:00:00.000Z"},"status":"active","beneficiary":{"reference":"Patient/3003"},"subscriberId":"88321","payor":[{"display":"Example Prior Payer"}]}

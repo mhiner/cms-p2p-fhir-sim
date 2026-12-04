@@ -1,0 +1,1 @@
+{"resourceType":"Observation","id":"obs-2002","meta":{"lastUpdated":"2024-08-01T09:30:00.000Z"},"status":"final","code":{"coding":[{"system":"http://loinc.org","code":"4548-4","display":"Hemoglobin A1c"}],"text":"Hemoglobin A1c"},"subject":{"reference":"Patient/2002"},"valueQuantity":{"value":7.1,"unit":"%"}}

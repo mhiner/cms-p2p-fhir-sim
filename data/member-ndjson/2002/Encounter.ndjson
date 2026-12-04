@@ -1,0 +1,1 @@
+{"resourceType":"Encounter","id":"enc-2002","meta":{"lastUpdated":"2024-08-01T09:30:00.000Z"},"status":"finished","class":{"system":"http://terminology.hl7.org/CodeSystem/v3-ActCode","code":"AMB","display":"ambulatory"},"subject":{"reference":"Patient/2002"},"period":{"start":"2024-08-01"}}

@@ -1,0 +1,1 @@
+{"resourceType":"Condition","id":"cond-4004","meta":{"lastUpdated":"2022-03-01T00:00:00.000Z"},"clinicalStatus":{"coding":[{"system":"http://terminology.hl7.org/CodeSystem/condition-clinical","code":"active"}]},"code":{"text":"Low back pain"},"subject":{"reference":"Patient/4004"}}

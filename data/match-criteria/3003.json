@@ -1,0 +1,19 @@
+{
+  "patientId": "3003",
+  "family": "Garcia",
+  "given": [
+    "Maria",
+    "Elena"
+  ],
+  "birthDate": "1990-06-14",
+  "gender": "female",
+  "identifiers": [
+    {
+      "system": "http://example.org/old-payer/identifiers/member",
+      "value": "88321"
+    }
+  ],
+  "subscriberIds": [
+    "88321"
+  ]
+}

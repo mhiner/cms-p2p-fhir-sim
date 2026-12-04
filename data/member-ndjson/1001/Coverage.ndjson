@@ -1,0 +1,1 @@
+{"resourceType":"Coverage","id":"cov-1001","meta":{"lastUpdated":"2024-06-15T12:00:00.000Z"},"status":"active","beneficiary":{"reference":"Patient/1001"},"subscriberId":"55678","payor":[{"display":"Example Prior Payer"}]}

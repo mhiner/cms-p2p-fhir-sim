@@ -1,0 +1,13 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "exportType",
+      "valueCanonical": "hl7.fhir.us.davinci-pdex#payertopayer"
+    },
+    {
+      "name": "_type",
+      "valueString": "Patient,Coverage,Condition,Encounter,Observation,ExplanationOfBenefit,DocumentReference"
+    }
+  ]
+}

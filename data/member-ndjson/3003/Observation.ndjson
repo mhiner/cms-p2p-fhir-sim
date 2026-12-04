@@ -1,0 +1,1 @@
+{"resourceType":"Observation","id":"obs-3003","meta":{"lastUpdated":"2025-02-01T15:00:00.000Z"},"status":"final","code":{"coding":[{"system":"http://loinc.org","code":"20150-9","display":"FEV1"}],"text":"FEV1"},"subject":{"reference":"Patient/3003"},"valueQuantity":{"value":2.4,"unit":"L"}}

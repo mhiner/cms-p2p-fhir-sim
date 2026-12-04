@@ -1,0 +1,19 @@
+{
+  "patientId": "2002",
+  "family": "Smith",
+  "given": [
+    "William",
+    "John"
+  ],
+  "birthDate": "1958-12-25",
+  "gender": "male",
+  "identifiers": [
+    {
+      "system": "http://example.org/old-payer/identifiers/member",
+      "value": "45567"
+    }
+  ],
+  "subscriberIds": [
+    "45567"
+  ]
+}

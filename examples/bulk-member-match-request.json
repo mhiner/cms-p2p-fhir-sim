@@ -1,0 +1,259 @@
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "MemberBundle",
+      "part": [
+        {
+          "name": "MemberPatient",
+          "resource": {
+            "resourceType": "Patient",
+            "id": "submitted-patricia",
+            "identifier": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                      "code": "MB"
+                    }
+                  ]
+                },
+                "system": "http://example.org/old-payer/identifiers/member",
+                "value": "55678"
+              }
+            ],
+            "name": [
+              {
+                "use": "official",
+                "family": "Person",
+                "given": ["Patricia", "Ann"]
+              }
+            ],
+            "gender": "female",
+            "birthDate": "1974-12-25"
+          }
+        },
+        {
+          "name": "CoverageToMatch",
+          "resource": {
+            "resourceType": "Coverage",
+            "status": "active",
+            "beneficiary": { "reference": "Patient/submitted-patricia" },
+            "subscriberId": "55678",
+            "payor": [{ "display": "Example Prior Payer" }]
+          }
+        },
+        {
+          "name": "Consent",
+          "resource": {
+            "resourceType": "Consent",
+            "status": "active",
+            "scope": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+                  "code": "patient-privacy"
+                }
+              ]
+            },
+            "category": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+                    "code": "INFA"
+                  }
+                ]
+              }
+            ],
+            "patient": { "reference": "Patient/submitted-patricia" },
+            "provision": { "type": "permit" }
+          }
+        }
+      ]
+    },
+    {
+      "name": "MemberBundle",
+      "part": [
+        {
+          "name": "MemberPatient",
+          "resource": {
+            "resourceType": "Patient",
+            "id": "submitted-william",
+            "name": [
+              {
+                "use": "official",
+                "family": "Smith",
+                "given": ["William", "John"]
+              }
+            ],
+            "gender": "male",
+            "birthDate": "1958-12-25"
+          }
+        },
+        {
+          "name": "CoverageToMatch",
+          "resource": {
+            "resourceType": "Coverage",
+            "status": "active",
+            "beneficiary": { "reference": "Patient/submitted-william" },
+            "subscriberId": "45567",
+            "payor": [{ "display": "Example Prior Payer" }]
+          }
+        },
+        {
+          "name": "Consent",
+          "resource": {
+            "resourceType": "Consent",
+            "status": "active",
+            "scope": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+                  "code": "patient-privacy"
+                }
+              ]
+            },
+            "category": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+                    "code": "INFA"
+                  }
+                ]
+              }
+            ],
+            "patient": { "reference": "Patient/submitted-william" },
+            "provision": { "type": "permit" }
+          }
+        }
+      ]
+    },
+    {
+      "name": "MemberBundle",
+      "part": [
+        {
+          "name": "MemberPatient",
+          "resource": {
+            "resourceType": "Patient",
+            "id": "submitted-nina",
+            "identifier": [
+              {
+                "system": "http://example.org/old-payer/identifiers/member",
+                "value": "DOES-NOT-EXIST"
+              }
+            ],
+            "name": [
+              { "use": "official", "family": "Noone", "given": ["Nina"] }
+            ],
+            "gender": "female",
+            "birthDate": "2001-02-03"
+          }
+        },
+        {
+          "name": "CoverageToMatch",
+          "resource": {
+            "resourceType": "Coverage",
+            "status": "active",
+            "beneficiary": { "reference": "Patient/submitted-nina" },
+            "subscriberId": "DOES-NOT-EXIST",
+            "payor": [{ "display": "Example Prior Payer" }]
+          }
+        },
+        {
+          "name": "Consent",
+          "resource": {
+            "resourceType": "Consent",
+            "status": "active",
+            "scope": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+                  "code": "patient-privacy"
+                }
+              ]
+            },
+            "category": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+                    "code": "INFA"
+                  }
+                ]
+              }
+            ],
+            "patient": { "reference": "Patient/submitted-nina" },
+            "provision": { "type": "permit" }
+          }
+        }
+      ]
+    },
+    {
+      "name": "MemberBundle",
+      "part": [
+        {
+          "name": "MemberPatient",
+          "resource": {
+            "resourceType": "Patient",
+            "id": "submitted-james",
+            "identifier": [
+              {
+                "system": "http://example.org/old-payer/identifiers/member",
+                "value": "22019"
+              }
+            ],
+            "name": [
+              {
+                "use": "official",
+                "family": "Lee",
+                "given": ["James", "Robert"]
+              }
+            ],
+            "gender": "male",
+            "birthDate": "1965-11-02"
+          }
+        },
+        {
+          "name": "CoverageToMatch",
+          "resource": {
+            "resourceType": "Coverage",
+            "status": "active",
+            "beneficiary": { "reference": "Patient/submitted-james" },
+            "subscriberId": "22019",
+            "payor": [{ "display": "Example Prior Payer" }]
+          }
+        },
+        {
+          "name": "Consent",
+          "resource": {
+            "resourceType": "Consent",
+            "status": "active",
+            "scope": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+                  "code": "patient-privacy"
+                }
+              ]
+            },
+            "category": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+                    "code": "INFA"
+                  }
+                ]
+              }
+            ],
+            "patient": { "reference": "Patient/submitted-james" },
+            "provision": { "type": "permit" }
+          }
+        }
+      ]
+    }
+  ]
+}

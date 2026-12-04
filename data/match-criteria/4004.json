@@ -1,0 +1,20 @@
+{
+  "patientId": "4004",
+  "family": "Lee",
+  "given": [
+    "James",
+    "Robert"
+  ],
+  "birthDate": "1965-11-02",
+  "gender": "male",
+  "identifiers": [
+    {
+      "system": "http://example.org/old-payer/identifiers/member",
+      "value": "22019"
+    }
+  ],
+  "subscriberIds": [
+    "22019"
+  ],
+  "consentConstraint": true
+}

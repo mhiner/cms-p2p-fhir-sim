@@ -1,0 +1,10 @@
+{
+  "tasks": {
+    "start": "deno run --allow-net --allow-read --allow-write --allow-env=PORT,HOST,DATA_DIR,LOG_FILE,AUTH_ENABLED,OAUTH_CLIENT_ID,OAUTH_CLIENT_SECRET,OAUTH_TOKEN_TTL_SECONDS src/main.ts",
+    "test": "deno test --allow-read --allow-write --allow-net test/",
+    "check": "deno check src/main.ts test/"
+  },
+  "compilerOptions": {
+    "strict": true
+  }
+}

@@ -1,0 +1,1 @@
+{"resourceType":"Condition","id":"cond-3003","meta":{"lastUpdated":"2025-02-01T15:00:00.000Z"},"clinicalStatus":{"coding":[{"system":"http://terminology.hl7.org/CodeSystem/condition-clinical","code":"active"}]},"code":{"text":"Asthma"},"subject":{"reference":"Patient/3003"}}
