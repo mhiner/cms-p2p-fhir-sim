@@ -1,0 +1,33 @@
+version: "3.9"
+
+services:
+  deno-server:
+    image: denoland/deno:latest
+    container_name: deno-server
+    working_dir: /workspace
+
+    volumes:
+      - .:/workspace
+      - deno-cache:/deno-dir
+
+    environment:
+      DENO_DIR: /deno-dir
+      PORT: "8080"
+      HOST: "0.0.0.0"
+
+    command: deno task start
+
+    ports:
+      - "8080:8080"
+
+    restart: unless-stopped
+
+    # networks:
+    #   - ncdhhs-io
+
+volumes:
+  deno-cache:
+
+# networks:
+#   ncdhhs-io:
+#     external: true
